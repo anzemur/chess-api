@@ -2,7 +2,7 @@
 
 var mongoose = require('mongoose');
 var chessAi = require('chess-ai-kong');
-var Chess = require('chess.js').Chess;
+var Chess = require('chess.js');
 // var chess = null;
 
 var ChessGame = mongoose.model('Chess');
@@ -283,7 +283,7 @@ exports.checkPosition = function(req, res) {
             var chess = new Chess(currentGame.chess);
             var positionStatus = new Status();
 
-            positionStatus.position = chess.get(res.body.position)
+            positionStatus.position = chess.get(req.body.position)
             res.json(positionStatus);
 
         } else {

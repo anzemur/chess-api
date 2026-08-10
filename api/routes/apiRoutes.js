@@ -66,7 +66,7 @@ module.exports = function(app) {
         .post(chessOnePlayerController.startNewGameWithFEN);
 
     versionRouter.route('/chess/one/start/pgn')
-        .post(chessOnePlayerController.startNewGameWithFEN);
+        .post(chessOnePlayerController.startNewGameWithPgn);
 
 
 
@@ -120,7 +120,7 @@ module.exports = function(app) {
         .post(chessTwoPlayersController.startNewGameWithFEN);
 
     versionRouter.route('/chess/two/start/pgn')
-        .post(chessTwoPlayersController.startNewGameWithFEN);
+        .post(chessTwoPlayersController.startNewGameWithPgn);
 
 
     /** Highscores routes **/
